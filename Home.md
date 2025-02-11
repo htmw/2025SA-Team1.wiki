@@ -34,7 +34,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 ### Sprints & Presentations
 
 1. Sprint 0
-<br />1a. [Watch Deliverable 1 Presentation Video](https://youtu.be/fmmJH9dz4p4) | DOWNLOAD
+<br />1a. [Watch Deliverable 0 Presentation Video](https://youtu.be/fmmJH9dz4p4) | DOWNLOAD
 <br />1b. Powerpoint | PDF
 
 ### Sprint Burndown Charts and Completed Tasks
@@ -42,7 +42,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 ### Retrospectives
 1. Sprint 0
-<br />1a. VIDEO | DOWNLOAD
+<br />1a. [Watch Retrospective 0 Video](https://youtu.be/cWeith1s-10) | DOWNLOAD
 
 ### Team Working Agreement
 * Word Doc | PDF

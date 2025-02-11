@@ -34,23 +34,23 @@ The user will be able to setup register a profile and sign in. Then users will b
 ### Sprints & Presentations
 
 1. Sprint 0
-<br />1a. [Watch Deliverable 0 Presentation Video](https://youtu.be/fmmJH9dz4p4) | DOWNLOAD
-<br />1b. Powerpoint | PDF
+<br />1a. [Watch Deliverable 0 Presentation Video](https://youtu.be/fmmJH9dz4p4) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20-%20Sprint%200%20Presentation.mp4)
+<br />1b. [Download Deliverable 0 Presentation Slides as Powerpoint](https://github.com/htmw/2025SA-Team1/blob/main/Files/Presentations/Sprint%200.pptx) | [Download Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%200%20Powerpoint.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
 
 
 ### Retrospectives
 1. Sprint 0
-<br />1a. [Watch Retrospective 0 Video](https://youtu.be/cWeith1s-10) | DOWNLOAD
+<br />1a. [Watch Retrospective 0 Video](https://youtu.be/cWeith1s-10) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20%20%20Sprint%200%20Retrospectives.mp4)
 
 ### Team Working Agreement
-* Word Doc | PDF
+* [Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Team%20Working%20Agreement%20.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Team%20Working%20Agreement%20.pdf)
 
 ## Additional Project Artifacts
 
 ### Product Personas
 
-1. IMG
-2. IMG
-3. IMG
+1. [Persona 1](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/persona1.PNG)
+2. [Persona 2](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/persona2.PNG)
+3. [Persona 3](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/persona3.PNG)

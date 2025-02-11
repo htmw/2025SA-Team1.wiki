@@ -41,7 +41,8 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 
 ### Retrospectives
-1. Sprint 0 | DOWNLOAD
+1. Sprint 0
+<br />1a. VIDEO | DOWNLOAD
 
 ### Team Working Agreement
 * Word Doc | PDF

@@ -2,7 +2,7 @@
 
 ## Project Description
 
-SchedulEd is a user-friendly scheduling app to help keep your life in order. Schedule meetings with other clients, or keep your reminders for your daily activies organized and in one place. The mobile application will allow user to easily setup meetings, schedules, reminders.
+ScheduleEd is a scheduling app that will assist teachers, parents, and students with the process of booking, managing, and tracking tutoring sessions. This app will focus on alleviating scheduling conflicts among all involved. Often, students have various commitments after school that are hard for the parents to manage. The times of these various extracurricular activities change. This has a trickledown effect on the teachers. This app will allow parents to book with a more flexible approach. They can go week by week, selecting times that work for them and their child. This app will eliminate scheduling conflicts, reduce ineffective communication, and avoid double-bookings and no-shows. In just the tap of a button, parents and students will be able to book, cancel, and reschedule appointments! The app will remind students/parents of their sessions and will allow the tutor to have a better scope at their week. It also will allow the tutor to notify parents of available times, rather than going back and forth, guessing what time will work. This app will aid many teachers, private tutors, and tutoring centers with a way to manage their learning schedule in a much more organized fashion. 
 
 [comment]: <> (, and allow other users to request meetings directly to you.)
 

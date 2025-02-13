@@ -39,6 +39,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 ### Sprint Burndown Charts and Completed Tasks
 
+1. [Sprint 0](LINK)
 
 ### Retrospectives
 1. Sprint 0

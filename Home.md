@@ -39,7 +39,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 0](LINK)
+1. [Sprint 0](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Capstone_Project_Spring_2025_1739409587.xlsx%20-%20capstone%20project%20spri.pdf)
 
 ### Retrospectives
 1. Sprint 0

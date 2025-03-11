@@ -75,4 +75,4 @@ The user will be able to setup register a profile and sign in. Then users will b
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/User%20Stories%20w%20Acceptance.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/User%20Stories%20w%20Acceptance.xlsx)
 
 ### Application Test Cases
-[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Test%20Cases.xlsx) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Test%20Cases.pdf)
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Test%20Cases.xlsx)

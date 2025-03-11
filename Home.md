@@ -40,7 +40,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 2. Sprint 1
 <br />1a. [Watch Deliverable 1 Presentation Video](LINK) | [Click here to download mp4 File](LINK)
-<br />1b. [Download Deliverable 1 Presentation Slides as Powerpoint](LINK) | [Download Deliverable 0 Presentation Slides as PDF](LINK)
+<br />1b. [Download Deliverable 1 Presentation Slides as Powerpoint](https://github.com/htmw/2025SA-Team1/blob/main/Files/Presentations/Sprint%201.pptx) | [Download Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%201%20Presentation.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
 
@@ -58,6 +58,11 @@ The user will be able to setup register a profile and sign in. Then users will b
 ### Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Team%20Working%20Agreement%20.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Team%20Working%20Agreement%20.pdf)
 
+### Diagram
+* [Architecture Diagram](https://github.com/htmw/2025SA-Team1/blob/main/Files/Diagrams/Architecture%20Diagram.png)
+* [Conceptual Diagram](https://github.com/htmw/2025SA-Team1/blob/main/Files/Diagrams/Concept%20Diagram.jpg)
+* [Sequence Diagram](https://github.com/htmw/2025SA-Team1/blob/main/Files/Diagrams/Sequence%20Diagram.png)
+
 ## Additional Project Artifacts
 
 ### Product Personas
@@ -65,3 +70,9 @@ The user will be able to setup register a profile and sign in. Then users will b
 1. [Persona 1](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/persona1.PNG)
 2. [Persona 2](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/persona2.PNG)
 3. [Persona 3](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/persona3.PNG)
+
+### User Stories w/ Acceptance Criteria
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/User%20Stories%20w%20Acceptance.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/User%20Stories%20w%20Acceptance.xlsx)
+
+### Application Test Cases
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Test%20Cases.xlsx) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Test%20Cases.pdf)

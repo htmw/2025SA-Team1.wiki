@@ -40,7 +40,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 2. Sprint 1
 <br />1a. [Watch Deliverable 1 Presentation Video](LINK) | [Click here to download mp4 File](LINK)
-<br />1b. [Download Deliverable 1 Presentation Slides as Powerpoint](https://github.com/htmw/2025SA-Team1/blob/main/Files/Presentations/Sprint%201.pptx) | [Download Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%201%20Presentation.pdf)
+<br />1b. [Download Deliverable 1 Presentation Slides as Powerpoint](https://github.com/htmw/2025SA-Team1/blob/main/Files/Presentations/Sprint%201.pptx) | [Download Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%201%20Presentation.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
 

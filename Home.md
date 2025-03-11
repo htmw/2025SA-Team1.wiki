@@ -39,7 +39,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 <br />1b. [Download Deliverable 0 Presentation Slides as Powerpoint](https://github.com/htmw/2025SA-Team1/blob/main/Files/Presentations/Sprint%200.pptx) | [Download Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%200%20Powerpoint.pdf)
 
 2. Sprint 1
-<br />1a. [Watch Deliverable 1 Presentation Video](LINK) | [Click here to download mp4 File](LINK)
+<br />1a. [Watch Deliverable 1 Presentation Video](https://youtu.be/9obR4_m1H0U) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20-%20Sprint%201%20Presentation.mp4)
 <br />1b. [Download Deliverable 1 Presentation Slides as Powerpoint](https://github.com/htmw/2025SA-Team1/blob/main/Files/Presentations/Sprint%201.pptx) | [Download Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%201%20Presentation.pdf)
 
 ### Sprint Burndown Charts and Completed Tasks
@@ -53,7 +53,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 <br />1a. [Watch Retrospective 0 Video](https://youtu.be/cWeith1s-10) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20%20%20Sprint%200%20Retrospectives.mp4)
 
 2. Sprint 1
-<br />1a. [Watch Retrospective 1 Video](LINK) | [Click here to download mp4 File](LINK)
+<br />1a. [Watch Retrospective 1 Video](https://youtu.be/8j2v9zAmI38) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20Sprint%201%20Retrospectives.mp4)
 
 ### Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Team%20Working%20Agreement%20.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Team%20Working%20Agreement%20.pdf)

@@ -58,7 +58,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 ### Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Team%20Working%20Agreement%20.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Team%20Working%20Agreement%20.pdf)
 
-### Diagram
+### Diagrams
 * [Architecture Diagram](https://github.com/htmw/2025SA-Team1/blob/main/Files/Diagrams/Architecture%20Diagram.png)
 * [Conceptual Diagram](https://github.com/htmw/2025SA-Team1/blob/main/Files/Diagrams/Concept%20Diagram.jpg)
 * [Sequence Diagram](https://github.com/htmw/2025SA-Team1/blob/main/Files/Diagrams/Sequence%20Diagram.png)

@@ -88,7 +88,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 ### Application Test Cases
 [View Sprint 1 Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%201%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Sprint%201%20Test%20Cases.xlsx)
-[View Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%202%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Sprint%202%20Test%20Cases.xlsx)
+<br />[View Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%202%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Sprint%202%20Test%20Cases.xlsx)
 
 ### Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Technical%20Paper%20Sprint%202.pdf) | [Download Technical Paper as Word](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Technical%20Paper%20Sprint%202.docx)

@@ -60,7 +60,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 
 2. [Sprint 2](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Sprint%202%20Burndown.png)
 
-3. [Sprint 1]( LINK )
+3. [Sprint 3]( LINK )
 
 ### Retrospectives
 1. Sprint 0

@@ -49,18 +49,18 @@ The user will be able to setup register a profile and sign in. Then users will b
 <br />3a. [Watch Sprint 2 Live Demo](https://youtu.be/14w0dKVjWkI) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20%20%20Sprint%202%20Live%20Demo.mp4)
 
 4. Sprint 3
-<br />1a. [Watch Deliverable 3 Presentation Video]( LINK ) | [Click here to download mp4 File]( LINK )
-<br />1b. [Download Deliverable 3 Presentation Slides as Powerpoint]( LINK ) | [Download Deliverable 3 Presentation Slides as PDF]( LINK )
-<br />2a. [Watch Sprint 3 Planning Video]( LINK ) | [Click here to download mp4 File]( LINK )
-<br />3a. [Watch Sprint 3 Live Demo]( LINK ) | [Click here to download mp4 File]( LINK )
+<br />1a. [Watch Deliverable 3 Presentation Video](https://youtu.be/A_qoIcXJ-9s) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20Sprint%203%20Presentation.mp4)
+<br />1b. [Download Deliverable 3 Presentation Slides as Powerpoint](https://github.com/htmw/2025SA-Team1/blob/main/Files/Presentations/Sprint%203.pptx) | [Download Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%203%20Presentation.pdf)
+<br />2a. [Watch Sprint 3 Planning Video](https://youtu.be/XcPxmjidiT4) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20Sprint%203%20Planning.mp4)
+<br />3a. [Watch Sprint 3 Live Demo](https://youtu.be/81OhlFD7v3c) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20Sprint%203%20Live%20Demo.mp4)
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1]( LINK )
+1. [Sprint 1](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Sprint%201%20Burndown.png)
 
 2. [Sprint 2](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Sprint%202%20Burndown.png)
 
-3. [Sprint 3]( LINK )
+3. [Sprint 3](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Sprint%203%20Burndown.png)
 
 ### Retrospectives
 1. Sprint 0
@@ -73,7 +73,7 @@ The user will be able to setup register a profile and sign in. Then users will b
 <br />1a. [Watch Retrospective 2 Video](https://youtu.be/mUGimLwfTlI) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20Sprint%202%20Retrospectives.mp4)
 
 2. Sprint 3
-<br />1a. [Watch Retrospective 3 Video]( LINK ) | [Click here to download mp4 File]( LINK )
+<br />1a. [Watch Retrospective 3 Video](https://youtu.be/xMGvg4EB7qs) | [Click here to download mp4 File](https://github.com/htmw/2025SA-Team1/blob/main/Files/Videos/OtherThanTeam1%20Sprint%203%20Retrospectives.mp4)
 
 ### Team Working Agreement
 * [Team Working Agreement as Word Document](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Team%20Working%20Agreement%20.docx) | [Team Working Agreement as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Team%20Working%20Agreement%20.pdf)
@@ -97,7 +97,10 @@ The user will be able to setup register a profile and sign in. Then users will b
 ### Application Test Cases
 [View Sprint 1 Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%201%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Sprint%201%20Test%20Cases.xlsx)
 <br />[View Sprint 2 Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%202%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Sprint%202%20Test%20Cases.xlsx)
-<br />[View Sprint 3 Test Cases Spreadsheet as PDF]( LINK ) | [View Test Cases Spreadsheet as Excel Workbook]( LINK )
+<br />[View Sprint 3 Test Cases Spreadsheet as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Sprint%203%20Test%20Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2025SA-Team1/blob/main/Files/Spreadsheet/Sprint%203%20Test%20Cases.xlsx)
 
 ### Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/Technical%20Paper%20Sprint%202.pdf) | [Download Technical Paper as Word](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/Technical%20Paper%20Sprint%202.docx)
+
+### Deployment User Manuel
+[View Deployment User Manuel as PDF](https://github.com/htmw/2025SA-Team1/blob/main/Files/PDFs/SchedulED%20Deployment_User%20Manual%20Capstone%20Project.pdf) | [Download Deployment User Manuel as Word](https://github.com/htmw/2025SA-Team1/blob/main/Files/Documents/SchedulED%20Deployment_User%20Manual%20Capstone%20Project.docx)
